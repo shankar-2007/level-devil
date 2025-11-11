@@ -1,0 +1,10 @@
+english
+french
+german
+spanish
+japanese
+brazilian
+portuguese
+schinese
+latam
+tchinese

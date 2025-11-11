@@ -1,0 +1,114 @@
+[
+  {
+    "description": "Die.",
+    "displayName": "Oh You Died",
+    "hidden": 0,
+    "icon": "achievement_images/af5a2a86406f3cf7b5de56ce6a28aec3660bcb6d.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "First_Death"
+  },
+  {
+    "description": "Collect all coins on first Coins level.",
+    "displayName": "Cha-Ching!",
+    "hidden": 0,
+    "icon": "achievement_images/2235e2f75839efd8682f24238ea99df8f8e3eab0.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "All_Coins"
+  },
+  {
+    "description": "Reach the first ending.",
+    "displayName": "First Ending",
+    "hidden": 0,
+    "icon": "achievement_images/7934f8190e8bc2f685c4403b228e6e2f94943434.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "First_Ending"
+  },
+  {
+    "description": "Reach the second ending.",
+    "displayName": "Second Ending",
+    "hidden": 0,
+    "icon": "achievement_images/6aadfaecc1b84a1caf4b1badb831f095a749241b.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Second_Ending"
+  },
+  {
+    "description": "Find one of the secret levels.",
+    "displayName": "It Is a Secret to Everyone",
+    "hidden": 0,
+    "icon": "achievement_images/bf33fae946f1929d38ad4d38b7086d37feb2394a.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Secret_Level"
+  },
+  {
+    "description": "Find five hidden keys.",
+    "displayName": "Unlocked!",
+    "hidden": 0,
+    "icon": "achievement_images/ccccdfefe953a32fb836955779ae73aea256b43f.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Find_Five_Keys"
+  },
+  {
+    "description": "Complete a speed run of part 1.",
+    "displayName": "Speedy",
+    "hidden": 0,
+    "icon": "achievement_images/7cf2f02dc44d18c8f55072be7ffba8827942207e.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Speedrun_Part_1"
+  },
+  {
+    "description": "Complete a speed run of part 2",
+    "displayName": "Speedier",
+    "hidden": 0,
+    "icon": "achievement_images/83855f201bdc6e91b5f89a84d58244a11fc9ad9c.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Speedrun_Part_2"
+  },
+  {
+    "description": "Died 1000 times",
+    "displayName": "Dying to Play",
+    "hidden": 0,
+    "icon": "achievement_images/47f5c5faaafa5341ac9a2e217269998bf2507b43.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "1000_Deaths"
+  },
+  {
+    "description": "Survive for 60 seconds in final Bullets level.",
+    "displayName": "Bullet Dodger",
+    "hidden": 0,
+    "icon": "achievement_images/45530fd058203ffdbbb2f32d468bcfcef4f678c1.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Bullet_Dodger"
+  },
+  {
+    "description": "Complete a speed run of part 1 in under 17 minutes",
+    "displayName": "More Speedier",
+    "hidden": 0,
+    "icon": "achievement_images/540570f2df3dfb2a60014d9e565420f8a76e0daf.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Speedier_Part_1"
+  },
+  {
+    "description": "Complete a speed run of part 2 in under 22 minutes",
+    "displayName": "More Speedierest",
+    "hidden": 0,
+    "icon": "achievement_images/7628904dff0b0e85a4beafdc202092b1e04c4ea8.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Speedier_Part_2"
+  },
+  {
+    "description": "Complete a speedrun of part 1 in under 15 minutes",
+    "displayName": "Even More Speedierester",
+    "hidden": 0,
+    "icon": "achievement_images/06f9501e156884d6673f4ed24374859310f31bc5.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Speediest_Part_1"
+  },
+  {
+    "description": "Complete a speedrun of part 2 in under 20 minutes",
+    "displayName": "More Speediesteresterest",
+    "hidden": 0,
+    "icon": "achievement_images/ca6a10cd56b4b91ffc723db9bc324397208bac63.jpg",
+    "icongray": "achievement_images/9a52f1c2e43e6c4612c32891b7d23c38c3429564.jpg",
+    "name": "Speediest_Part_2"
+  }
+]
